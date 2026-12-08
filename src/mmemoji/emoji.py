@@ -10,7 +10,7 @@ import builtins
 import json
 import re
 from os.path import basename
-from typing import Any, BinaryIO
+from typing import Any, BinaryIO, cast
 
 from mattermostautodriver import TypedDriver as Mattermost
 from mattermostautodriver.exceptions import (
@@ -249,5 +249,8 @@ class Emoji:
             If Emoji does not exist
         """
         if self.metadata and "id" in self.metadata:
-            return self._mm.emoji.get_emoji_image(self.metadata["id"]).content
+            return cast(
+                "bytes",
+                self._mm.emoji.get_emoji_image(self.metadata["id"]).content,
+            )
         raise EmojiNotFound(self)
