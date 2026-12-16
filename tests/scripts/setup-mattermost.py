@@ -13,7 +13,7 @@ BASE_URL = f"http://{HOST}:{PORT}"  # NOSONAR
 CONTAINER = os.environ.get("MATTERMOST_CONTAINER", "mattermost-mmemoji")
 TAG = os.environ.get(
     "MATTERMOST_VERSION",
-    "12.2.0@sha256:f98cb0a49e0173f83dc581762a73158d14f29328cf1064dfe2434bc9f5ed6050",
+    "12.2.1@sha256:a7cab6d2636d78d757ff1fbc32e9d9a956c39b75960f8dfcf8a17257c728cce7",
 )
 IMAGE = f"docker.io/mattermost/mattermost-preview:{TAG}"
 
