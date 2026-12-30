@@ -8,7 +8,7 @@ dev = [
   "pytest-cov==7.1.0",
   "ruff==0.17.8",
   "ty==1.5.0",
-  "types-tabulate==0.10.0.20261217",
+  "types-tabulate==0.10.0.20261223",
 ]
 
 [project]
